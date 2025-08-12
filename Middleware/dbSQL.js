@@ -1,6 +1,6 @@
 const { Sequelize } = require('sequelize');
 
-const sequelize = new Sequelize('testdb', 'root', 'Chopra@10', {
+const sequelize = new Sequelize('testdb', 'root', 'password', {
   host: 'localhost',
   dialect: 'mysql',
   logging: false,
@@ -16,3 +16,4 @@ const sequelize = new Sequelize('testdb', 'root', 'Chopra@10', {
 })();
 
 module.exports = sequelize;
+
